@@ -17,7 +17,7 @@ If it is already running, then it should be visible when typing 'forever list'. 
  * Check to ensure that you have set up the webhook on the organization that you are creating the repository under. This needs to be set up correctly and it also needs to be have the 'repository created' event selected so that GitHub will notify the server when a new repository is created.
     * If the webhook is setup correctly, check and see if there have been any failures reported by GitHub itself regarding the webhook. If it has an X, it is possible that the server is not running. Try start the server and try again.
     * If the webhook is setup and GitHub thinks it is all fine, then check on the Design server to see the logs for the Project Creator. To do this, find out which process it is running as using forever. Run 'forever list' and see if there is a process running there. The run 'forever logs <id>' which will dump the output of the program so that you can see if there were any issues with it`
-     * If there were errors reported, you will need to contact  Jonno Schmidt (jonno@schmidtfam.us) and report the problem.
-     * If not, then ensure that Jenkins is running correctly, and check to see if there is a pom.xml file in the root of the repository.
+       * If there were errors reported, you will need to contact  Jonno Schmidt (jonno@schmidtfam.us) and report the problem.
+       * If not, then ensure that Jenkins is running correctly, and check to see if there is a pom.xml file in the root of the repository.
 * I created a new repository, and it created a job, but it is not building correctly. 
  * It is possible that the webhook was not set up by Jenkins. To do this, you may have to enter it manually.
