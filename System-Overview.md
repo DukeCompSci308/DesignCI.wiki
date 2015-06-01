@@ -2,10 +2,10 @@ The system is made up of several different tools:
 * Project Creator
   * This is a custom tool that monitors GitHub for repository creation and then creates maven files, Doxygen files, and sets up a job on Jenkins CI.
 
- * Jenkins CI
+* Jenkins CI
    * This is a continuous integration server that is used to monitor the repositories and build projects when they are changed (code pushed). It also monitors pull requests and provides feedback on them whether they have built or not.
 
- * SonarQube
+* SonarQube
    * This is a code quality analysis tool that is used to monitor the code quality of the student work. It has configurable rules that are used in the analysis of the code and creates issues for each problem found. In addition to this, it is able to measure different metrics, including lines of code, duplicated code, etc.
 
 
