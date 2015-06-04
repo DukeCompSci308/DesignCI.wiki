@@ -4,4 +4,4 @@ This Wiki is a guide for the system that is being used in the Duke Computer Scie
 
 Since there are many moving parts to the system, this guide will attempt to explain the different components: how they work on their own and how they work together. 
 
-View the [Project Overview](project-overview)
+View the [System Overview](System-Overview)
