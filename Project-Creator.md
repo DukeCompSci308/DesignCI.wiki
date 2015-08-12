@@ -2,6 +2,7 @@ Project Creator is a server that runs on the main server. It is a program writte
 
 This sever needs to be running at all times so that new repositories on GitHub will automatically create Jenkins jobs, and thus run SonarQube analyses. The program should run as a monitored daemon such that if there is a problem with the server and it crashes, it will just start up again. 
 
+## Setup Webhook
 There is one item that needs to be configured in order to make the entire system work, and that is setting up a Webhook on the organization that is hosting the repositories. Since the organization changes every semester (why is there not a hierarchical organizational structure in GitHub :( ), this needs to be done every semester after the organization is created. Make sure that you never create any repositories before setting up the webhook as this will require you to manually set up the projects which is an arduous task (and hence why I automated it).
 
 To set up the webhook, perform the following steps:
