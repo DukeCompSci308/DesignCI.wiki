@@ -1,16 +1,14 @@
 Project Creator is a server that runs on the main server. It is a program written in Node.js that makes use of several libraries that allow it to manage the creation process of new projects. In addition to these libraries, it makes use of some custom-written libraries that encapsulate information and make the connection process easier.
 
 This sever needs to be running at all times so that new repositories on GitHub will automatically create Jenkins jobs, and thus run SonarQube analyses. The program should run as a monitored daemon such that if there is a problem with the server and it crashes, it will just start up again. 
-> TODO: need to make it start at system startup automatically.
 
-There is one item that needs to be configured in order to make the entire system work, and that is setting up a Webhook on the organization that is hosting the repositories. Since the organization changes every semester (why is there not a hierarchical organizational structure :( ), this needs to be done every semester after the organization is created. Make sure that you never create any repositories before setting up the webhook as this will require you to manually set up the projects which is an arduous task (and hence why I automated it).
+There is one item that needs to be configured in order to make the entire system work, and that is setting up a Webhook on the organization that is hosting the repositories. Since the organization changes every semester (why is there not a hierarchical organizational structure in GitHub :( ), this needs to be done every semester after the organization is created. Make sure that you never create any repositories before setting up the webhook as this will require you to manually set up the projects which is an arduous task (and hence why I automated it).
 
 To set up the webhook, perform the following steps:
 1. Go to the settings page of the organization. [example (Spring 2015)](https://github.com/organizations/duke-compsci308-spring2015/settings/hooks)
 2. Create a new webhook, and enter this URL as the Payload URL: `http://cs308.colab.duke.edu:3000/github/webhook`. Select the `Send me everything` option to send all events, and then hit save. When you hit save it should send a test event to the server. If that worked, then all should be good. If not, check under troubleshooting information. 
 
-In case the Project Creator does not work properly, you can manually start or restart it. To do this, SSH into the server (design.cs.duke.edu) and change to the /opt/designCI folder. Once in here, enter 'forever start bin/www' to start the program as a daemon.
-If it is already running, then it should be visible when typing 'forever list'. This will list the running daemons being managed by the forever program. You can stop and program by typing 'forever stop <id>', where id is the number of the process.
+In case the Project Creator does not work properly, you can manually start or restart it. To do this, SSH into the server (design.cs.duke.edu). Once in, run the following command to check on the status of the program: ```sudo status designci-github```. If things look ok, you may want to try restarting the service by running ```sudo restart designci-github```. If the program was not running, run ```sudo start designci-github```.
 
 #Troubleshooting
 * I created a new repository, but there is no project created on Jenkins.
