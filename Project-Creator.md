@@ -19,3 +19,11 @@ In case the Project Creator does not work properly, you can manually start or re
        * If not, then ensure that Jenkins is running correctly, and check to see if there is a pom.xml file in the root of the repository.
 * I created a new repository, and it created a job, but it is not building correctly. 
  * It is possible that the webhook was not set up by Jenkins. To do this, you may have to enter it manually.
+
+## Viewing Logs
+
+If something goes wrong, the logs are the best place to find out what happened.
+To do this, SSH into the server and run the following commands: ```sudo forever logs```. This will list the programs that are running as well as their log files.
+You can either view the log files directly by opening the file or running ```sudo forever logs [index]``` where index is the number on the left of the program.
+```designci-github``` is the most important program running, whereas ```designci-website``` is the project metrics website.
+
