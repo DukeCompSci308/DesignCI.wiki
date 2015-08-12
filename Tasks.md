@@ -19,9 +19,9 @@ Follow the guide [here](https://github.com/DukeCompSci308/DesignCI/wiki/Project-
 
 ## Setup Webhooks for new Organization
 
-After creating the new organization for the semester, make sure you add a Webhook to the organization by following the steps on this page: [Project Creator](https://github.com/DukeCompSci308/DesignCI/wiki/Project-Creator)
+After creating the new organization for the semester, make sure you add a Webhook to the organization by following the steps on [this page](https://github.com/DukeCompSci308/DesignCI/wiki/Project-Creator#setup-webhook).
 
 ## Change SonarQube Home Page Projects
 
-Change the home page of SonarQube to filter for the new semester's projects by following this guide: [SonarQube](https://github.com/DukeCompSci308/DesignCI/wiki/SonarQube)
+Change the home page of SonarQube to filter for the new semester's projects by following this guide: [SonarQube](https://github.com/DukeCompSci308/DesignCI/wiki/SonarQube#changing-the-home-page-projects)
 
