@@ -13,7 +13,7 @@ You want to check up on the jobs that are building on Jenkins to make sure thing
 
 ## Check on the DesignCI Logs
 
-Follow the guide here to ensure that DesignCI programs aren't reporting any weird issues.
+Follow the guide [here](https://github.com/DukeCompSci308/DesignCI/wiki/Project-Creator#viewing-logs) to ensure that DesignCI programs aren't reporting any weird issues.
 
 # Every Semester
 
